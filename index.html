@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[Company Name] — [Industry Sector]</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  
+  <script src="https://unpkg.com/feather-icons/dist/feather.min.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <div class="ticker">
+    <div class="ticker-track" id="tickerTrack">
+      <span class="ticker-item">[Industry Sector]</span>
+      <span class="ticker-item">[Certification / Accreditation]</span>
+      <span class="ticker-item">[Key Commitment or Initiative]</span>
+      <span class="ticker-item">[Key Metric or Milestone]</span>
+      <!-- Duplicated for seamless loop -->
+      <span class="ticker-item">[Industry Sector]</span>
+      <span class="ticker-item">[Certification / Accreditation]</span>
+      <span class="ticker-item">[Key Commitment or Initiative]</span>
+      <span class="ticker-item">[Key Metric or Milestone]</span>
+    </div>
+  </div>
+
+  <nav>
+    <a class="nav-logo" href="#" onclick="showPage('home'); return false;">
+      <div class="nav-logo-mark"></div>
+      <div>
+        <div class="nav-logo-text">[Company Name]</div>
+        <div class="nav-logo-sub">[Tagline]</div>
+      </div>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#" class="nav-link active" onclick="showPage('home');    return false;" id="nav-home"    class="active">Home</a></li>
+      <li><a href="#" class="nav-link" onclick="showPage('about');   return false;" id="nav-about"            >About Us</a></li>
+      <li><a href="#" class="nav-link" onclick="showPage('services');return false;" id="nav-services"          >Services</a></li>
+      <li><a href="#" class="nav-link" onclick="showPage('esg');     return false;" id="nav-esg"               >ESG</a></li>
+      <li><a href="#" class="nav-link" onclick="showPage('careers'); return false;" id="nav-careers"           >Careers</a></li>
+      <li><a href="#" class="nav-link nav-cta" onclick="showPage('contact'); return false;" id="nav-contact" class="nav-cta">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ── Page Mount Points ── -->
+  <!-- Each page partial is loaded here at runtime by loadPages() below -->
+  <div id="pages-container"></div>
+
+  <footer>
+  <div class="footer-top">
+
+    <div class="footer-brand">
+      <a class="nav-logo" href="#" onclick="showPage('home'); return false;">
+        <div class="nav-logo-mark"></div>
+        <div>
+          <div class="nav-logo-text">[Company Name]</div>
+          <div class="nav-logo-sub">[Tagline]</div>
+        </div>
+      </a>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. [Company Name] is an
+        independent [company type] delivering [core value proposition] across [service areas]
+        on [X] continents since [YEAR].
+      </p>
+      <div class="footer-social">
+        <a class="footer-social-btn" href="#">in</a>
+        <a class="footer-social-btn" href="#">tw</a>
+        <a class="footer-social-btn" href="#">yt</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h5>Company</h5>
+      <a class="footer-link" onclick="showPage('about')">About Us</a>
+      <a class="footer-link" onclick="showPage('about')">Leadership</a>
+      <a class="footer-link" onclick="showPage('about')">History</a>
+      <a class="footer-link" onclick="showPage('esg')">Sustainability</a>
+      <a class="footer-link">Press &amp; Media</a>
+      <a class="footer-link">Investor Relations</a>
+    </div>
+
+    <div class="footer-col">
+      <h5>Services</h5>
+      <a class="footer-link" onclick="showPage('services')">[Service 1]</a>
+      <a class="footer-link" onclick="showPage('services')">[Service 2]</a>
+      <a class="footer-link" onclick="showPage('services')">[Service 3]</a>
+      <a class="footer-link" onclick="showPage('services')">[Service 4]</a>
+      <a class="footer-link" onclick="showPage('services')">[Service 5]</a>
+      <a class="footer-link" onclick="showPage('services')">[Service 6]</a>
+    </div>
+
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <a class="footer-link" onclick="showPage('contact')">[Office 1] HQ</a>
+      <a class="footer-link" onclick="showPage('contact')">[Office 2] Office</a>
+      <a class="footer-link" onclick="showPage('contact')">[Office 3] Office</a>
+      <a class="footer-link" onclick="showPage('careers')">Careers</a>
+      <a class="footer-link" onclick="showPage('contact')">Media Enquiries</a>
+      <a class="footer-link footer-link--emergency">Emergency: [+XX XXX XXX XXXX]</a>
+    </div>
+
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© [YEAR] [Company Name] Ltd. Registered in [Country] [Reg. No.]. All rights reserved.</div>
+    <div class="footer-legal">
+      <a class="footer-legal-link" href="#">Privacy Policy</a>
+      <a class="footer-legal-link" href="#">Cookie Policy</a>
+      <a class="footer-legal-link" href="#">Terms of Use</a>
+    </div>
+  </div>
+</footer>
+
+  <script src="main.js"></script>
+
+</body>
+</html>
